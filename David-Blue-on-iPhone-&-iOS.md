@@ -22,3 +22,4 @@
 ### Other Stuff
 
 * [iOS Apps To Watch](http://simp.ly/p/kq5Khv) (Pretty out of date Simplenote.)
+* [Siri Shortcuts GitHub Repo](https://github.com/extratone/shortcuts)
