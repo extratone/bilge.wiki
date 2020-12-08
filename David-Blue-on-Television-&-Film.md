@@ -1,3 +1,5 @@
+![David Blue on Television & Film](https://i.snap.as/q826fE0S.png)
+
 |                             Work                             |                   Subject                   |        Date         |
 | :----------------------------------------------------------: | :-----------------------------------------: | :-----------------: |
 | "[**Stairs, Wiggling**](https://bilge.world/star-wars-the-force-awakens-review)" |       *Star Wars: The Force Awakens*        | January 20th, 2016  |
