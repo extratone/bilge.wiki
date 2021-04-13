@@ -3,6 +3,7 @@
 <u>Adjective</u>
 
 *(Of an individual, project, social dynamic, single event, etc.)*
+
 **Less present in popular discourse than is contextually appropriate.**
 
 When I use the term "undercovered," I am describing something which "mainstream media" (*technology journalism*, most often) has not, is not, and/or is not likely to adequately amplify according to my own framework of relevance.
