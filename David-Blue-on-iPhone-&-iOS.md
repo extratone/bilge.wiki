@@ -17,9 +17,9 @@
 
 ⁜ "[**Z̴͏a͞l͟g͝o͏ ̕G͟͝e͞n͞҉è̛ŗ͡a͝͞t̴o҉r͞ for iOS**](https://bilge.world/zalgo-generator-ios-app-review)" - May 15th, 2020
 
-⁜ "[Tweetbot 6 for iOS Review](https://bilge.world/tweetbot-6-ios-review)" - March 1st, 2021
+⁜ "[**Tweetbot 6 for iOS Review**](https://bilge.world/tweetbot-6-ios-review)" - March 1st, 2021
 
-⁜ "[iPhone and Music: For Artists, Curators, and Enthusiasts](https://bilge.world/iphone-ios-music-apps)" - April 19th, 2021
+⁜ "[**iPhone and Music: For Artists, Curators, and Enthusiasts**](https://bilge.world/iphone-ios-music-apps)" - April 19th, 2021
 
 ⁜ "iPhone 12 Pro Max" - [*Coming Soon*](https://github.com/extratone/bilge/issues/45)
 
