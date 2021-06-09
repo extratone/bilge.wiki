@@ -1,6 +1,4 @@
-# Blessed Web Utilities
-
-* [Blessed Web Utilities](https://raindrop.io/davidblue/view/13380122/page%3D3)
+* [**Blessed Web Utilities**](https://raindrop.io/davidblue/view/13380122/page%3D3)
 * [Paste.as](https://paste.as/)
 * [metascraper, easily scrape metadata from an article on the web.](https://metascraper.js.org/#/)
 * [Chrome Bookmarks Recovery Tool](https://rongjiecomputer.github.io/chrome/bookmark-recovery/#windows)
