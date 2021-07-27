@@ -1,25 +1,21 @@
 # Curation by David Blue
 
-_(Very much a work in progress.)_
+<img src="../../bilge/images/raindrop.png" alt="raindrop" style="zoom: 33%;" />
 
-A brief scroll though my **Digital Magazine Collection**, which I just only in the past month "transferred" to [Raindrop](https://www.notion.so/Raindrop-327fb2d818194cef9d437563a25ee35a). 
+Raindrop has since introduced [**an incredibly gorgeous profiles feature**](https://raindrop.io/davidblue), which *mostly* replaces the function of this page.
 
 ## [Raindrop Collections](https://davidblue.wtf/raindrop)
 
 # Audio
 
-[Skids by David Blue](https://bit.ly/dbskidsam)
+### [Apple Music](https://music.apple.com/profile/asphaltapostle)
 
-[Chordophone Communion by David Blue](https://bit.ly/chordocom)
+- [**C̸ ̵O̷ ̴N̵ ̶T̸ ̵A̵ ̴C̶ ̵T̴ by David Blue**]([Contact by David Blue on Apple Music](https://music.apple.com/us/playlist/c-o-n-t-a-c-t/pl.u-gxbl78DCgYaAGJ))
+- [Skids by David Blue](https://bit.ly/dbskidsam)
+- [Chordophone Communion by David Blue](https://bit.ly/chordocom)
+- [Forza As Curator by David Blue]([‎Forza As Curator by David Blue on Apple Music](https://bit.ly/forzacuration))
 
-[C̸ ̵O̷ ̴N̵ ̶T̸ ̵A̵ ̴C̶ ̵T̴ by David Blue]([‎C̸ ̵O̷ ̴N̵ ̶T̸ ̵A̵ ̴C̶ ̵T̴ by David Blue on Apple Music](https://bit.ly/dbcontactam))
+**Podcast Subscriptions** 
 
-[Forza As Curator by David Blue]([‎Forza As Curator by David Blue on Apple Music](https://bit.ly/forzacuration))
-
-[Fleetwood Mac - Dreams (Gigamesh Edit) by 4040Creative | Free Listening on SoundCloud](https://soundcloud.com/4040creative/dreams-gigamesh-edit-mp3)
-
-[Software To Watch]([Notion – The all-in-one workspace for your notes, tasks, wikis, and databases.](https://www.notion.so/Software-To-Watch-ba031b85e9444a788a91386e1aa538f5))
-
-[Reading List]([Notion – The all-in-one workspace for your notes, tasks, wikis, and databases.](https://www.notion.so/Reading-List-0969691101534503b765bde97a7b89e3))
-
-[David Blue's Media Queue ]([Notion – The all-in-one workspace for your notes, tasks, wikis, and databases.](https://www.notion.so/a0c9b869e352477d98652494459df189))
+* [PocketCasts Web Link](https://lists.pocketcasts.com/771256c3-7103-4e6f-a0be-041be4602479)
+* [Local .OPML](curation/podcasts.opml)
