@@ -1,5 +1,3 @@
-# Highlights
-
 Annotation using the in-development Safari Extension, [**Highlights**](https://testflight.apple.com/join/OONmU0Z2), created by *MacStories*' Finn.
 
 This is a relatively experimental thing I’m doing. For more “””useful””” annotation, see [**my Hypothesis profile**](https://hypothes.is/users/DavidBlue).
