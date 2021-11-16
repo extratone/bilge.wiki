@@ -1,6 +1,6 @@
 Annotation using the in-development Safari Extension, [**Highlights**](https://testflight.apple.com/join/OONmU0Z2), created by *MacStories*' Finn.
 
-This is a relatively experimental thing I’m doing. For more “””useful””” annotation, see [**my Hypothesis profile**](https://hypothes.is/users/DavidBlue).
+This is a relatively experimental thing I’m doing. For more “””useful””” annotation, see [**my Hypothesis profile**](https://hypothes.is/users/DavidBlue) and/or my brand new (also experimental) [Annotation Raindrop Collection](https://raindrop.io/davidblue/annotation-21356040).
 
 *(May or may not keep [this Gist](https://gist.github.com/extratone/00e5f4a3db9708a37fa5b195e0ca9a49) updated in parallel.)*
 
