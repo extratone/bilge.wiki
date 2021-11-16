@@ -1,0 +1,1 @@
+A custom footer, eh? Well... If you've somehow found yourself here having no idea who the heck """"[David Blue](https://bit.ly/whoisdavidblue)"""" is, he'd certainly love to hear ***how*** you found it!
