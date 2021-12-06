@@ -1,4 +1,4 @@
-## Define: UNDERCOVERED
+# Define: UNDERCOVERED
 
 <u>Adjective</u>
 
