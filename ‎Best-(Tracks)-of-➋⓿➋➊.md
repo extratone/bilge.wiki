@@ -26,4 +26,4 @@
 | Mars                           | Qrion - Featuring Mars Kasei | https://song.link/i/1581092689    |
 | I Have a Love - Overmono Remix | For Those I Love             | https://song.link/i/1566023459    |
 | Say Something                  | Kylie Minogue                | https://song.link/i/1586649177    |
-| Out of Sort                    | BAILE                        | https://song.link/i/1591498695    |
+| Out of Sorts                   | BAILE                        | https://song.link/i/1591498695    |
