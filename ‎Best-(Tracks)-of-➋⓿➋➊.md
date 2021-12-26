@@ -1,3 +1,5 @@
+![Best of 2021 Cover Art](https://user-images.githubusercontent.com/43663476/144007296-8d74db20-4af6-4ac9-8e8f-75b79347b72f.png)
+
 | Track Title                    | Artist                       | URL                               |
 |:------------------------------:|:----------------------------:|:---------------------------------:|
 | Strawberry                     | Doss                         | https://song.link/i/1553501219    |
