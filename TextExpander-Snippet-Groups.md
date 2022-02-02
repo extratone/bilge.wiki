@@ -1,0 +1,8 @@
+### [Extratext](https://app.textexpander.com/public/14093096578d4f40eeea15649f5cefbb)
+My general use snippet group. Not particularly useful to anyone.
+
+### [Telegram](https://app.textexpander.com/public/de52c54ef169a96393d50cb4752706ce)
+A Telegram-specific snippet group. Possibly useful for channel/group admins.
+
+### [Tot](https://app.textexpander.com/public/4cef7d32b411c6686d50c7eaff75a7a7)
+A snippet group specific to [Tot for macOS](https://apps.apple.com/us/app/tot/id1491071483).
