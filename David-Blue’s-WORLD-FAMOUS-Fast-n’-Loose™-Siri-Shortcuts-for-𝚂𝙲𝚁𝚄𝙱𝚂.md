@@ -1,8 +1,11 @@
-[Shortlink](https://bit.ly/gitscrubs) - `https://bit.ly/gitscrubs`
+- [Shortlink](https://bit.ly/gitscrubs) - `https://bit.ly/gitscrubs`
+- [Pastery](https://www.pastery.net/eujzmz/#eujzmz)
+- [WTF](https://davidblue.wtf/scrubs/)
+- [Siri Shortcut](https://routinehub.co/shortcut/10978/)
 
 ![OMNIMEMOJI](https://i.snap.as/p8U6kW1g.png)
 
-**All** of the Siri Shortcuts I’ve created or modified over the years and and thought worthy of sharing, prioritizing those which I have not shared on either my [RoutineHub](https://routinehub.co/user/blue) or [ShareShortcuts](https://shareshortcuts.com/u/blue/) profiles. You shouldn’t encounter share URLS from *any* Shortcuts or File Shariing services, here - I thought a commitment to generating fresh `icloud.com/shortcuts`  URLs exclusively for this project would be in its best interest - I haven’t exactly been dilligently keeping track of them throughout the history of Siri Shortcuts as they’ve been exclusively shared this way…
+**All** of the Siri Shortcuts I’ve created or modified over the years and thought worthy of sharing, prioritizing those which I have not shared on either my [RoutineHub](https://routinehub.co/user/blue) or [ShareShortcuts](https://shareshortcuts.com/u/blue/) profiles. You shouldn’t encounter share URLS from *any* Shortcuts or File Shariing services, here - I thought a commitment to generating fresh `icloud.com/shortcuts`  URLs exclusively for this project would be in its best interest - I haven’t exactly been dilligently keeping track of them throughout the history of Siri Shortcuts as they’ve been exclusively shared this way…
 
 ## Most Utilitarian (In Theory…)
 
@@ -12,6 +15,7 @@
 - [Text Replacement](https://www.icloud.com/shortcuts/e6d56b3fe8bc40639a60f166315f255b)
 - [gps](https://www.icloud.com/shortcuts/c22c676ab4ee4b98b5a49b6112957b3c)
 - [sl](https://www.icloud.com/shortcuts/7c3946b289a846cb9e63f0bdade93fa5) (The best Odesli quick share automation in history.)
+- [Unpaywall](https://www.icloud.com/shortcuts/5ba5aa17593e4524843d69866800adb2)
 
 ## Music/Audio Delights
 
@@ -31,11 +35,15 @@
 
 ## Personal/Brand
 - [The Psalms Ebook](https://www.icloud.com/shortcuts/eff33d5e122449deb190c70992022c97)
+- [DavodTime](https://www.icloud.com/shortcuts/5a4ebd4ed057415b8915c535951c1059)
 
 ## Legacy/Drywall Media
 - [trent](https://www.icloud.com/shortcuts/7a319d5b68b84fabb8e0c0bea441bb24)
 - [birthday](https://www.icloud.com/shortcuts/4c2c7fd58aa84208bce08b69936aafbf)
 - [WYGD](https://www.icloud.com/shortcuts/fd519a1a72c34a3d8559779826b23353)
+- [Minecraft Flying Tutorial](https://www.icloud.com/shortcuts/a1c368c909c741a2864d0dd747115354)
+- [homedepot](https://www.icloud.com/shortcuts/3409ec23198c4f34a82f08a8b680bd1e)
 
 ## Okay
 - [NILLA](https://www.icloud.com/shortcuts/d0ed337c304f430993f2c8d8953d5e69)
+- [BIG WORDLE](https://www.icloud.com/shortcuts/965dd56d81684881954be591303a962d)
