@@ -1,4 +1,3 @@
-# TextExpander Snippet Groups
 - [r/davidblue](https://reddit.com/r/davidblue/comments/siy633/textexpander_snippet_groups/)
 - [Psalms Wiki](https://github.com/extratone/bilge/wiki/TextExpander-Snippet-Groups)
 
