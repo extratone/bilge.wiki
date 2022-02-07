@@ -1,7 +1,11 @@
+Updated `02072022-133122`
+- [David Blue’s WORLD FAMOUS Fast n’ Loose™ Siri Shortcuts for 𝚂𝙲𝚁𝚄𝙱𝚂 · extratone/bilge Wiki](https://github.com/extratone/bilge/wiki/David-Blue%E2%80%99s-WORLD-FAMOUS-Fast-n%E2%80%99-Loose%E2%84%A2-Siri-Shortcuts-for-%F0%9D%9A%82%F0%9D%99%B2%F0%9D%9A%81%F0%9D%9A%84%F0%9D%99%B1%F0%9D%9A%82)
 - [Shortlink](https://bit.ly/gitscrubs) - `https://bit.ly/gitscrubs`
 - [Pastery](https://www.pastery.net/eujzmz/#eujzmz)
 - [WTF](https://davidblue.wtf/scrubs/)
+- [r/davidblue](https://reddit.com/r/davidblue/comments/sir6pm/david_blues_world_famous_fast_n_loose_siri/)
 - [Siri Shortcut](https://routinehub.co/shortcut/10978/)
+- [Gist](https://gist.github.com/3f3748f2ee1cd0820ba099cb05809054)
 
 ![OMNIMEMOJI](https://i.snap.as/p8U6kW1g.png)
 
@@ -16,6 +20,9 @@
 - [gps](https://www.icloud.com/shortcuts/c22c676ab4ee4b98b5a49b6112957b3c)
 - [sl](https://www.icloud.com/shortcuts/7c3946b289a846cb9e63f0bdade93fa5) (The best Odesli quick share automation in history.)
 - [Unpaywall](https://www.icloud.com/shortcuts/5ba5aa17593e4524843d69866800adb2)
+- [TrippleTap Reminders](https://www.icloud.com/shortcuts/d17211cfac484c7f87ebd16b164ebce3)
+- [fuckaudio](https://www.icloud.com/shortcuts/726eb2a7877446f8a8dc681947ee8f48)
+- [Speedy Home Screen](https://www.icloud.com/shortcuts/4576d20841194a2e8c82569e7eecc9ec)
 
 ## Music/Audio Delights
 
@@ -32,6 +39,8 @@
 - [FUTURELAND](https://www.icloud.com/shortcuts/3da59e509709437d90927ba65860fc3a) 
 - [WITNESS](https://www.icloud.com/shortcuts/62afd3c029da456aa62d593de28145c4)
 - [Meow](https://www.icloud.com/shortcuts/a32e7771f97c43feb5e228dc2c94a868)
+- [Honk!](https://www.icloud.com/shortcuts/4dd2b2bf7110408b9fcde3f5811e5a02)
+- [IKNOW](https://www.icloud.com/shortcuts/bed4693885b3425daa96deabf1d12e53)
 
 ## Personal/Brand
 - [The Psalms Ebook](https://www.icloud.com/shortcuts/eff33d5e122449deb190c70992022c97)
