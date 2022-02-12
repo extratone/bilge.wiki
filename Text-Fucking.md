@@ -1,3 +1,5 @@
+![Discerning Yelp Connoisseur ](https://i.snap.as/K2E9UV7S.png)
+
 **Text Fucking** *verb*
 a.) hardcore text manipulation.
 b.) destruction of usable digital text.
